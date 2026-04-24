@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="app_color">#33BD8C</color>
+    <color name="purple_700">#33BD8C</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green">#33BD8C</color>
+    <color name="gray">#FFFFFF</color>
+    <color name="gray_f8">#F8F8F8</color>
+    <color name="sky_color">#EAEEF5</color>
+    <color name="text_black">#333333</color>
+    <color name="background_color">#FFFFFF</color>
+    <color name="white76">#BCFFFFFF</color>
+    <color name="white9d">#9D9D9D</color>
+    <color name="blue_b">#1C81A3</color>
+    <color name="textbalck">#051117</color>
+    <color name="green_b">#50763E</color>
+    <color name="white_gray">#F6F6F6</color>
+    <color name="gray_9D9D9D">#9D9D9D</color>
+    <color name="black_161616">#161616</color>
+    <color name="line_color">#F0F0F0</color>
+    <color name="red">#EA4335</color>
+    <color name="grayish">#E1E1E1</color>
+    <color name="hhhh">#F7F7F7</color>
+
+
+
+    <color name="color_start">#FF0000</color> <!-- Start color for header section -->
+    <color name="color_end">#00FF00</color>   <!-- End color for header section -->
+    <color name="color_banner_start">#0000FF</color> <!-- Start color for banner section -->
+    <color name="color_banner_end">#FFFF00</color>   <!-- End color for banner section -->
+
+</resources>
